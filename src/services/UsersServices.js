@@ -4,7 +4,7 @@ export default {
   getUsers () {
     return Api().get('/getUsers')
   },
-  addUsers () {
-    return Api().get('/addUsers')
+  addUsers (form) {
+    return Api().post('/addUsersRFID', { name: form.name, rfidCode: form.kode_rfid })
   }
 }
